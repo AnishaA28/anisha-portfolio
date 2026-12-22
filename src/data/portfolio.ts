@@ -5,7 +5,7 @@ export const profile = {
   experience: "2 Years",
   email: "ani13011997@gmail.com",
   github: "https://github.com/your-username",
-  linkedin: "https://www.linkedin.com/in/your-profile",
+  linkedin: "https://www.linkedin.com/in/anisha-a-8b5534166/",
   summary:
     "QA Engineer with around 2 years of experience in software development and testing. Hands-on experience with Python, Django, Reflex, manual testing, application testing and API testing. Interested in exploring AI models and applying them to practical software workflows.",
 };
